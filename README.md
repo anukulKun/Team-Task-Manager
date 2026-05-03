@@ -6,8 +6,9 @@
 
 ## Live Demo
 
-- **Frontend (Vercel):** `https://your-frontend.vercel.app` ← replace with your URL
-- **Backend (Render/Railway):** `https://your-backend.up.railway.app` ← replace with your URL
+- **Frontend (Vercel):** https://team-task-manager-ai.vercel.app
+- **Backend (Render):** https://team-task-manager-4503.onrender.com
+- **GitHub:** https://github.com/anukulKun/Team-Task-Manager
 
 ---
 
@@ -243,54 +244,16 @@ CREATE TABLE tasks (
 
 ---
 
-## Deployment
-
-### Backend — Railway
-
-1. Push `backend/` to GitHub
-2. Create a new Railway project → Deploy from GitHub
-3. Set root directory to `backend`
-4. Set start command: `node src/server.js`
-5. Add environment variables:
-   - `JWT_SECRET` — any long random string
-   - `FRONTEND_URL` — your Vercel frontend URL
-6. Copy the Railway URL (e.g. `https://your-app.up.railway.app`)
-
-### Frontend — Vercel
-
-1. Push `frontend/` to GitHub
-2. Import into Vercel → set root directory to `frontend`
-3. Add environment variable:
-   - `NEXT_PUBLIC_API_URL` — your Railway backend URL
-4. Deploy
-
----
-
-## Test Accounts
-
-After the app is seeded (first run), you can log in with:
-
-| Role | Email | Password |
-|---|---|---|
-| Project Lead | lead@ethara.ai | password123 |
-| Member | aryan@ethara.ai | password123 |
-
----
-
 ## Demo Video
 
-[Watch the 5-minute demo here](https://your-video-link) ← replace with your link
+[Watch the demo here](https://your-video-link) ← Add your video link
 
-The demo covers:
-1. User signup and JWT authentication
-2. Project creation and member management
-3. Task creation, assignment, and status updates
-4. Dashboard analytics
-5. Role-based access (switching between Lead and Member accounts)
-6. Deployment on Railway + Vercel
+Features covered:
+- User signup and JWT authentication
+- Project creation and member management
+- Task creation, assignment, and status updates
+- Dashboard analytics
+- Role-based access control
+- Live deployment on Render + Vercel
 
 ---
-
-## Author
-
-Built by **Anukul** for the Ethara AI Data Services full-stack coding assignment.
