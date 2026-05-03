@@ -266,7 +266,7 @@ export default function LandingPage() {
 
       {/* HERO */}
       <section className="hero">
-        <div className="hero-eyebrow fu">Ethara AI Internship Assignment</div>
+        <div className="hero-eyebrow fu">Ethara AI</div>
         <h1 className="fu2">
           Manage Tasks.<br />
           <span className="muted">Ship Projects.</span>

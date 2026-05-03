@@ -1,8 +1,8 @@
 # Ethara AI — Team Task Manager
 
-> A full-stack team task management application where Project Leads create projects, assign tasks to team members, track progress, and view analytics — built with Next.js, Express, and SQLite.
+A full-stack team task management application where Project Leads create projects, assign tasks to team members, track progress, and view analytics — built with Next.js, Express, and SQLite.
 
----
+
 
 ## Live Demo
 
@@ -10,7 +10,7 @@
 - **Backend (Render):** https://team-task-manager-4503.onrender.com
 - **GitHub:** https://github.com/anukulKun/Team-Task-Manager
 
----
+
 
 ## Features
 
@@ -49,7 +49,7 @@
 | View all tasks | ✅ | assigned only |
 | View dashboard | ✅ | ✅ (own data) |
 
----
+
 
 ## Tech Stack
 
@@ -61,7 +61,7 @@
 | Auth | JWT (jsonwebtoken), bcryptjs |
 | Deployment | Railway (backend), Vercel (frontend) |
 
----
+
 
 ## Project Structure
 
@@ -96,7 +96,7 @@ team-task-manager/
             └── users.js
 ```
 
----
+
 
 ## Local Setup
 
@@ -155,7 +155,7 @@ npm run dev
 
 Frontend runs at `http://localhost:3000`
 
----
+
 
 ## API Endpoints
 
@@ -194,7 +194,7 @@ Frontend runs at `http://localhost:3000`
 |---|---|---|
 | GET | `/api/users` | List all users (for dropdowns) |
 
----
+
 
 ## Database Schema
 
@@ -242,11 +242,11 @@ CREATE TABLE tasks (
 );
 ```
 
----
+
 
 ## Demo Video
 
-[Watch the demo here](https://your-video-link) ← Add your video link
+[Watch the demo here](https://your-video-link)
 
 Features covered:
 - User signup and JWT authentication
@@ -256,4 +256,4 @@ Features covered:
 - Role-based access control
 - Live deployment on Render + Vercel
 
----
+
